@@ -1,0 +1,13 @@
+{
+  "name": "baban-ai-x-md",
+  "version": "1.0.0",
+  "description": "BABAN AI X MD",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=20"
+  }
+}

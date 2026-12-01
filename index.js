@@ -1,4 +1,4 @@
-const { commands } = require("./commands");
+const { commands } = require("./COMMANDS");
 
 console.log("BABAN AI X MD is starting...");
 console.log("Project is ready!");
